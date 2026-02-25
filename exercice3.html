@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1 style="text-align: center; color: red;">Exercice 3</h1>
+
+    <script>
+        const TAUX_TVA=0.20 ;
+        var prixHT =30 ;
+        var TVA=prixHT *TAUX_TVA ;
+        var prix_TTC= prixHT +(TAUX_TVA * prixHT) ;
+        console.log(`Prix HT :${prixHT}€ | TVA (20%) :${TVA}€ | Prix TTC :${prix_TTC} €`)
+
+        TAUX_TVA = 0.30;
+        console.log(TAUX_TVA) //Uncaught TypeError: Assignment to constant variable. 
+
+
+    </script>
+</body>
+</html>

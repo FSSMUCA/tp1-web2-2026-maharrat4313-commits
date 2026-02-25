@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1 style="text-align: center; color: red;">Exercice 4</h1>
+
+    <script>
+
+let prenom = window.prompt("Quel est votre prénom ?");
+let age=window.prompt("Quel est votre âge ? ") ;
+let N_age = Number(age);
+
+let anneeNaissance=2025-age ;
+
+window.alert("Bonjour " + prenom + " ! Vous êtes né(e) vers " + anneeNaissance + ".");
+let consul=window.confirm("Afficher dans la console ?");
+
+if (consul) {
+    console.log("Bonjour " + prenom + " ! Vous êtes né(e) vers " + anneeNaissance + ".")
+}
+else {
+    console.log("L'utilisateur a refusé l'affichage.");
+    window.alert("Pas de problème, rien n'est affiché dans la console.");
+}
+
+
+
+
+    </script>
+</body>
+</html>

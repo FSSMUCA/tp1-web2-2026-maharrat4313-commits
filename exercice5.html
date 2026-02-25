@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1 style="text-align: center; color: red;">Exercice 5</h1>
+
+    <h1>Ma fiche de présentation</h1>
+<p id="nomComplet">...</p>
+<p id="age">...</p>
+<p id="ville">...</p>
+<p id="presentation">...</p>
+```
+
+    <script>
+        let prenom="mohamed" ; 
+        let nom="aharrat" ; 
+        let age=20 ;
+        let ville = "marrakech" ; 
+
+        document.getElementById("nomComplet").innerHTML=`le nom complet est ${prenom} ${nom}`;
+        document.getElementById("age").innerHTML=`l'age est ${age}`;
+        document.getElementById("ville").innerHTML=`ville est ${ville}` ; 
+
+
+        document.getElementById("presentation").innerHTML=`Je m'appelle ${prenom} ${nom}, j'ai ${age} ans et j'habite à ${ville}.`
+        document.title = "Fiche de " + prenom;
+
+    </script>
+</body>
+</html>
